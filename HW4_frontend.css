@@ -1,0 +1,171 @@
+:root {
+  --accent: #2b6cb0;
+  --muted: #6c757d;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: #222;
+  padding-top: 80px;
+}
+
+header.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.logo-box {
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.container-section {
+  padding: 30px 15px;
+}
+
+/* ===== Part 1: Responsive Typography ===== */
+.responsive-typography h1 {
+  font-size: 2rem;
+}
+
+.responsive-typography p {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 576px) {
+  .responsive-typography h1 {
+    font-size: 2.4rem;
+  }
+  .responsive-typography p {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .responsive-typography h1 {
+    font-size: 3rem;
+  }
+}
+
+/* ===== Three Boxes (red) ===== */
+.three-boxes {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: #ff4c4c; /* красный фон */
+  border: 2px solid #cc0000; /* тёмно-красная рамка */
+  color: white;
+  padding: 20px;
+  flex: 1 1 100%;
+  min-width: 220px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+/* Tablet — 2 в ряд */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .box {
+    flex: 1 1 calc((100% - 16px) / 2);
+  }
+}
+
+/* Desktop — 3 в ряд */
+@media (min-width: 992px) {
+  .box {
+    flex: 1 1 calc((100% - 32px) / 3);
+  }
+}
+
+/* ===== Columns (green) ===== */
+.card {
+  background: #2ecc71; /* ярко-зелёный фон */
+  border: 2px solid #27ae60; /* тёмно-зелёная рамка */
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* ===== Portfolio Section (blue dark) ===== */
+.project-card {
+  background: #0b3b66; /* тёмно-синий фон */
+  border: 2px solid #072a4a;
+  color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.4);
+}
+
+.project-card h5 {
+  color: #66b3ff; /* светло-синий заголовок */
+}
+
+.project-card p {
+  color: #dce6f7; /* мягкий текст */
+}
+
+/* ===== Sidebar and Footer ===== */
+.sidebar {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 20px;
+  position: sticky;
+  top: 110px;
+}
+
+.footer {
+  margin-top: 30px;
+  padding: 18px 0;
+  background: #0b3b66;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* Hide sidebar on small screens */
+@media (max-width: 767.98px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* ===== Image size ===== */
+img {
+  width: 200px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}

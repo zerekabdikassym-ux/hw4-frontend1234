@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HW#4 — Responsive Web Design</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Подключение твоего CSS -->
+  <link rel="stylesheet" href="HW4_frontend.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navbar ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-light container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-box"></div>
+        <div>
+          <strong>My Portfolio</strong><br><small class="muted">Student: Zerek Abdikassym</small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#part1">Part 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part2">Part 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Part 1 ===== -->
+    <section id="part1" class="container-section">
+      <h2>Part 1 — Media Queries</h2>
+
+      <article class="responsive-typography">
+        <h1>Responsive Typography</h1>
+        <p>The text size adapts to the width of the screen using media queries.</p>
+      </article>
+
+      <hr>
+
+      <article>
+        <h3>Task 1 — Responsive Layout</h3>
+        <p>There are three boxes: 3 on the desktop, 2 on the tablet, and 1 on the mobile.</p>
+
+        <div class="three-boxes">
+        <div class="box"><h4>Box 1</h4><p>This box demonstrates responsive design: it becomes wider on mobile devices.</p></div>
+        <div class="box"><h4>Box 2</h4><p><img src="https://static.redsale.by/knowledgegraph/article/tutors/profession-artist.png" alt="image of painter" title="image of painter"></p></div>
+        <div class="box"><h4>Box 3</h4><p>Each box automatically rearranges when the screen size changes.</p>
+  </div>
+</div>
+
+      </article>
+    </section>
+
+    <!-- ===== Part 2 ===== -->
+    <section id="part2" class="container-section">
+      <h2>Part 2 — Bootstrap Grid</h2>
+
+      <article>
+        <h3>Task 2 — Responsive Columns (Bootstrap)</h3>
+        <p>3 speakers on desktop, 2 on tablet, 1 on mobile.</p>
+
+        <div class="row g-3 mt-2">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+              <h5>Column 1</h5>
+              <p>Mercedes-Benz — немецкая торговая марка и одноимённая компания — производитель легковых автомобилей премиального класса, грузовых автомобилей, автобусов и других транспортных средств, входящая в состав концерна «Mercedes-Benz Group». Является одним из самых узнаваемых автомобильных брендов во всём мире[5]. Штаб-квартира Mercedes-B.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+              <h5>Column 2</h5>
+              <p>BMW AG — немецкий производитель автомобилей, мотоциклов, двигателей, а также велосипедов. Более 45 % акций принадлежит семье Квандт[4]. Председателем правления компании является Оливер Ципсе. Главный дизайнер — Йозеф Кабан[5]. В списке крупнейших публичных компаний мира Forbes Global 2000 за 2025 год BMW Group заняла 81-е место[6].</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+              <h5>Column 3</h5>
+              <p>Audi AG — немецкая[4] автомобилестроительная компания в составе концерна Volkswagen Group, специализирующаяся на выпуске автомобилей под маркой Audi. Штаб-квартира расположена в городе Ингольштадт (Германия). Девиз — Vorsprung durch Technik (с нем. — «Прогресс через технологии»). Объём производства в 2016 году составил около.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <hr>
+
+      <article>
+        <h3>Task 3 — Bootstrap Navigation Bar</h3>
+      </article>
+    </section>
+
+    <!-- ===== Part 3: Portfolio ===== -->
+    <section id="portfolio" class="container-section">
+      <h2>Part 3 — Portfolio Page</h2>
+      <div class="row gy-4">
+        <div class="col-12 col-lg-8">
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <div class="card project-card">
+                <img src="https://via.placeholder.com/800x400?text=Project+1" class="img-fluid" alt="">
+                <div class="card-body">
+                  <h5>Project 1 - Calculus 1</h5>
+                  <p>Математический анализ
+анализу соответствуют программы курсов с наименованием «исчисление» (англ. Calculus). Предшественниками математического анализа были античный метод исчерпывания...
+82 КБ (5949 слов) - 09:06, 13 июля 2025</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <div class="card project-card">
+                <img src="https://via.placeholder.com/800x400?text=Project+2" class="img-fluid" alt="">
+                <div class="card-body">
+                  <h5>Project 2 - Calculus 2</h5>
+                  <p>Математи́ческий ана́лиз (классический математический анализ) — совокупность разделов математики, соответствующих историческому разделу под наименованием «анализ бесконечно малых», объединяет дифференциальное и интегральное исчисления.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <div class="card project-card">
+                <img src="https://via.placeholder.com/800x400?text=Project+3" class="img-fluid" alt="">
+                <div class="card-body">
+                  <h5>Project 3 - Linear Algebra</h5>
+                  <p>Впервые опубликован в 1979 году, и использован для создания больших пакетов, например LAPACK. Интенсивно используемые в высокопроизводительных вычислениях, высокооптимизированные реализации интерфейса BLAS были разработаны производителями аппаратного обеспечения, такими как Intel, а также другими авторами (например, ATLAS — переносимый самооптимизирующийся BLAS).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="col-12 col-lg-4">
+          <div class="sidebar">
+            <h5>About me</h5>
+            <p>Student: Zerek Abdikassym<br>Group: IT-2403Х</p>
+            <hr>
+            <h6>Contacts</h6>
+            <p>Email: zerekabdikassym@gmail.com</p>
+            <h6>Skills</h6>
+            <ul>
+              <li>HTML / CSS</li>
+              <li>Bootstrap</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="container-section">
+      <div class="footer">
+        <p>HW#4 — Responsive Web Design · © 2025</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
